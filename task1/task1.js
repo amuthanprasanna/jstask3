@@ -1,5 +1,5 @@
 function employeeLogin() {
-  var companyName = "Stackly IT"; // Accessible outside the block
+  var companyName = "Stackly IT"; 
 
   let output = "";
 
